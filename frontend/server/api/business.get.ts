@@ -28,11 +28,11 @@ export default defineEventHandler(async (_event) => {
     ],
     rcs: '',
     address: {
-      street: '17 Rue Sadi Carnot',
-      postalCode: '59260',
-      city: 'Lezennes',
-      lat: 50.61429474530949,
-      lng: 3.113395081236185
+      street: '',
+      postalCode: '59000',
+      city: 'Lille',
+      lat: 50.629250,
+      lng: 3.057256
     },
     priceRange: '$$',
     foundingDate: '2024-12-14',
@@ -72,7 +72,7 @@ export default defineEventHandler(async (_event) => {
     contact: {
       telephone: '+33 07 86 20 94 59',
       email: 'labeautedineiah@gmail.com',
-      address: '17 Rue Sadi Carnot, 59260 Lezennes'
+      address: '59000'
     },
     socials: {
       instagram: {
