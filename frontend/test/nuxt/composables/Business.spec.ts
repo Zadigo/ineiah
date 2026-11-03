@@ -50,17 +50,29 @@ describe('useBusinessDetails', async () => {
   })
 })
 
-describe.skip('useWorkingDaysComposable', async () => {
+describe('useWorkingDaysComposable', async () => {
   it('should return working days based on options', () => {
-    const options: WorkingDaysOptions = {
+    const { workingDays } = useWorkingDaysComposable({
       only: 'Weekdays',
       startTime: '09:00',
       endTime: '17:00'
-    }
-    const { workingDays } = useWorkingDaysComposable(options)
+    })
     expect(workingDays.value).toHaveLength(5)
-    expect(workingDays.value[0].day).toBe('Monday')
-    expect(workingDays.value[0].startTime).toBe('09:00')
-    expect(workingDays.value[0].endTime).toBe('17:00')
+
+    const result = workingDays.value[0]
+    expect(result).toBeDefined()
+
+    expect(result?.day).toBe('Monday')
+    expect(result?.startTime).toBe('09:00')
+    expect(result?.endTime).toBe('17:00')
+  })
+
+  it.skip('should return weekends on selection', () => {
+    const { workingDays } = useWorkingDaysComposable({
+      only: 'Weekends',
+      startTime: '09:00',
+      endTime: '17:00'
+    })
+    expect(workingDays.value).toHaveLength(2)
   })
 })
