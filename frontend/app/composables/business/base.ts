@@ -29,8 +29,8 @@ export const businessDetails: BusinessDetails = {
   ],
   rcs: '',
   address: {
-    street: '17 Rue Sadi Carnot',
-    postalCode: '59260',
+    street: '',
+    postalCode: '59000',
     city: 'Lezennes',
     lat: 50.61429474530949,
     lng: 3.113395081236185
@@ -73,7 +73,7 @@ export const businessDetails: BusinessDetails = {
   contact: {
     telephone: '+33 07 86 20 94 59',
     email: 'labeautedineiah@gmail.com',
-    address: '17 Rue Sadi Carnot, 59260 Lezennes'
+    address: '59000'
   },
   socials: {
     instagram: {
@@ -123,6 +123,7 @@ export function useBusinessDetails() {
 
   const address = computed(() => {
     const address = get('address')
+    if (!address.street) return `${address.city}` + (', ' + (address.postalCode || ''))
     return `${address.street}, ${address.postalCode} ${address.city}`
   })
 

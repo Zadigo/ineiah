@@ -3,20 +3,20 @@ import { defineVitestProject } from '@nuxt/test-utils/config'
 
 export default defineConfig({
   test: {
-    setupFiles: [ './tests/setup.ts' ],
+    setupFiles: ['./test/setup.ts'],
     exclude: [
       'node_modules',
       '.nuxt',
       'dist',
-      'tests/__fixtures__',
-      'tests/e2e'
+      'test/__fixtures__',
+      'test/e2e'
     ],
     coverage: {
       enabled: true,
       provider: 'v8',
       reporter: ['text', 'json', 'html'],
       exclude: [
-        '**/tests/**', 
+        '**/test/**', 
         '**/node_modules/**', 
         '**/.nuxt/**',
         '**/dist/**',
@@ -48,7 +48,7 @@ export default defineConfig({
       await defineVitestProject({
         test: {
           name: 'integration',
-          include: [ 'test/integration/**/*.{test,spec}.ts' ],
+          include: ['test/integration/**/*.{test,spec}.ts'],
           environment: 'nuxt',
           testTimeout: 20000,
           tags: [

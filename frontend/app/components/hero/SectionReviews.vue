@@ -30,7 +30,7 @@
           <volt-divider />
 
           <div class="flex items-center space-x-5 mt-5">
-            <nuxt-img :src="review.reviewer.avatar || '/placeholder2.svg'" size="large" class="w-10 h-10 rounded-full" />
+            <nuxt-img :src="review.reviewer.avatar || '/placeholder2.svg'" :alt="`Google review from ${review.reviewer.name}`" size="large" class="w-10 h-10 rounded-full" />
             <div class="space-y-0">
               <h2 class="font-bold">
                 {{ review.reviewer.name }}

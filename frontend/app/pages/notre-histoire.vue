@@ -14,13 +14,27 @@
         </template>
 
         <p>
-          Je suis Ineïah, coiffeuse dans l’âme depuis l’âge de 3 ans — c’est du moins ce que me rappelaient mes
-          parents avec tendresse. Née de racines polonaises et yougoslaves, j’ai grandi bercée par la richesse des cultures, la musique et le mouvement.
-          La danse a été ma première passion : le folklore dès l’âge de 5 ans, puis le modern jazz, le contemporain, et aujourd’hui la
-          sensualité de la kizomba et de la salsa. Ce goût du rythme, de la précision et de la grâce, je le retrouve chaque jour dans mon travail.
-          J’ai aussi un amour profond pour la nature et la permaculture, que je pratique avec bonheur chez ma plus fidèle cliente, qui a 86 ans.
-          Cette connexion au vivant nourrit mon approche holistique du soin capillaire, ma sensibilité aux produits naturels et mon désir de prendre
-          soin des personnes autant que des cheveux.
+          Je suis Natacha Morel, coiffeuse dans l'âme depuis l'âge de 3 ans, c'est du moins ce 
+          que me rappelaient mes parents avec tendresse. Née de racines slaves, j'ai grandi bercée par la richesse 
+          des cultures, la musique et le mouvement. Ce goût de l'échange et de la découverte, je le retrouve chaque 
+          jour dans mon métier : chaque personne qui s'assoit dans mon fauteuil est une rencontre.
+        </p>
+
+        <p>
+          Mes premiers pas dans la coiffure, je les ai faits à Annecy, dans un salon italien tenu par une 
+          famille passionnée de coiffeurs, une véritable école de vie qui a forgé en moi la rigueur, 
+          le sens du détail et l'amour du beau geste. J'ai ensuite enrichi mon parcours au fil 
+          d'expériences variées, notamment dans un salon proposant des soins inspirés du Taoïsme, 
+          où j'ai découvert une approche plus douce et plus globale du cheveu, attentive à l'équilibre 
+          du cuir chevelu et au bien-être de la personne autant qu'à sa coiffure.
+        </p>
+
+        <p>
+          Aujourd'hui, j'aime travailler tous les types de cheveux, avec le même soin et la 
+          même exigence. Mais j'ai une passion particulière pour les cheveux texturés, qu'ils soient 
+          ondulés, bouclés ou crépus : comprendre leur nature, respecter leur mouvement et les sublimer 
+          sans jamais les contraindre. Mon désir est simple : que chaque personne reparte avec une 
+          coiffure qui lui ressemble et qui lui donne confiance.
         </p>
       </story-card>
 
@@ -95,10 +109,9 @@ useSeoMeta({
   title: titles[i18n.locale.value],
   description: descriptions[i18n.locale.value],
   author: get('legalName'),
-  twitterDescription: descriptions[i18n.locale.value],
-  twitterCard: 'summary_large_image',
   ogTitle: titles[i18n.locale.value],
   ogDescription: descriptions[i18n.locale.value],
+  ogLocale: i18n.locale.value,
   ogUrl: url.href
 })
 

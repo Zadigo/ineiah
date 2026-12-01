@@ -37,13 +37,14 @@ export type WorkingDaysOptions = {
  * If 'Custom' is selected, it will return the custom days provided in the options.
  */
 class WorkingDays {
-  private options: WorkingDaysOptions
+  options: WorkingDaysOptions
   private days: Days[]
   private workingDays: Days[]
   private weekends: Days[]
 
   constructor(options: WorkingDaysOptions) {
     this.options = options
+    console.log('Initial options', options)
     this.days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
     this.workingDays = this.days.filter((day) => {
       return day !== 'Saturday' && day !== 'Sunday'
@@ -54,6 +55,7 @@ class WorkingDays {
   }
 
   get workingDaysList(): WorkingDay[] {
+    console.log('Options', this.options)
     switch (this.options.only) {
       case 'Weekdays':
         return this.getWeekdays()
