@@ -1,6 +1,13 @@
-import { describe, it, expect } from 'vitest'
+import { describe, it, expect, vi } from 'vitest'
 import { mountSuspended } from '@nuxt/test-utils/runtime'
 import HeroBottomCta from '~/components/hero/BottomCta.vue'
+
+vi.mock('~/components/hero/buttons/Glass.vue', () => ({
+  default: defineComponent({
+    name: 'HeroButtonsGlass',
+    template: `<div data-test-id="hero-buttons-glass"></div>`
+  })
+}))
 
 describe("HeroBottomCta", () => {
   describe('call to actions', () => {
@@ -18,6 +25,8 @@ describe("HeroBottomCta", () => {
 
       expect(secondCta.exists()).toBeTruthy()
       expect(secondCta.attributes('href')).toContain('tel:')
+
+      console.log(component.html())
     })
 
     it('should all be clickable', async () => {
